@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VelocityTech | Company Profile - CareerExpert</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC; /* Level 0 Background */
+            color: #0b1c30;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(226, 232, 240, 0.5);
+        }
+        .level-1-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(26, 43, 60, 0.05);
+            border: 1px solid #E2E8F0;
+            transition: all 0.3s ease;
+        }
+        .level-1-card:hover {
+            box-shadow: 0px 8px 24px rgba(26, 43, 60, 0.08);
+            border-color: rgba(59, 130, 246, 0.1);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#0b1c30",
+                      "primary-fixed-dim": "#b7c8de",
+                      "on-tertiary-fixed": "#191c1e",
+                      "secondary-fixed-dim": "#adc6ff",
+                      "secondary-fixed": "#d8e2ff",
+                      "tertiary-fixed": "#e0e3e5",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#cbdbf5",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#0058be",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#38485a",
+                      "inverse-primary": "#b7c8de",
+                      "surface-container-highest": "#d3e4fe",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "surface-tint": "#4f6073",
+                      "inverse-surface": "#213145",
+                      "on-surface-variant": "#44474c",
+                      "surface-container": "#e5eeff",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "secondary-container": "#2170e4",
+                      "on-primary-fixed": "#0b1d2d",
+                      "outline": "#74777d",
+                      "surface-bright": "#f8f9ff",
+                      "error-container": "#ffdad6",
+                      "surface": "#f8f9ff",
+                      "tertiary": "#121617",
+                      "surface-variant": "#d3e4fe",
+                      "surface-container-low": "#eff4ff",
+                      "on-tertiary-container": "#8e9193",
+                      "on-primary-container": "#8192a7",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "tertiary-container": "#272a2c",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-container": "#fefcff",
+                      "primary": "#041627",
+                      "on-tertiary-fixed-variant": "#444749",
+                      "outline-variant": "#c4c6cd",
+                      "on-secondary-fixed": "#001a42",
+                      "on-secondary-fixed-variant": "#004395",
+                      "primary-fixed": "#d2e4fb",
+                      "background": "#f8f9ff",
+                      "primary-container": "#1a2b3c",
+                      "on-surface": "#0b1c30"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "margin-desktop": "32px",
+                      "gutter": "24px",
+                      "stack-lg": "48px",
+                      "stack-md": "24px",
+                      "stack-sm": "12px",
+                      "container-max": "1280px",
+                      "base-unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="w-full top-0 sticky bg-surface-container-lowest dark:bg-primary border-b border-outline-variant dark:border-outline shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">CareerExpert</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Find Jobs</a>
+<a class="text-secondary border-b-2 border-secondary pb-1 font-bold font-label-md text-label-md" href="#">Companies</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Salaries</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Resources</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center gap-4 mr-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low transition-all rounded-full">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low transition-all rounded-full">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2.5 rounded-lg font-label-md text-label-md active:scale-95 transition-all duration-150">Post a Job</button>
+<img class="w-10 h-10 rounded-full border border-outline-variant" data-alt="A professional user profile avatar showing a smiling person in professional attire, set against a clean, softly lit studio background with neutral tones to maintain corporate elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6bmwsmkyhix04GU5W65YrwpayLY9BGqFqL1G_Mu6nKLQ8KxY6JfQnE-bEIVCB41toE8d910T6snvqIQkAT30zqByH1MFsvSdxRkmItYSSIRFy-CsXG14uY5p8aKX0YrjCMLsCIgB8GIdiaiXijW-w4NBjMKdkRMOOMezPoPNEz5uQmOhZV3k9yXDsKfcRBDeIeFxw-ytfTzlJ6bYITbcvHIHkCAtvfHPAwlHmkKOvTdYhv6iA9IhG1eiKimd26SZUSUGUeHiWVrw"/>
+</div>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-desktop py-stack-md">
+<!-- Hero Header -->
+<header class="level-1-card p-stack-md mb-stack-md overflow-hidden relative">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[200px] absolute -top-10 -right-10" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div class="flex flex-col md:flex-row gap-gutter relative z-10">
+<div class="w-32 h-32 rounded-xl bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-5xl" data-icon="bolt">bolt</span>
+</div>
+<div class="flex flex-col justify-center flex-grow">
+<div class="flex flex-wrap items-center gap-4 mb-2">
+<h1 class="font-headline-lg text-headline-lg text-primary">VelocityTech</h1>
+<span class="bg-secondary-container/10 text-secondary px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            Verified Company
+                        </span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-4">Pioneering the next generation of Enterprise Resource Planning through AI-driven velocity.</p>
+<div class="flex flex-wrap gap-stack-sm text-on-surface-variant font-label-md text-label-md">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary" data-icon="domain">domain</span>
+                            Enterprise Software
+                        </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary" data-icon="groups">groups</span>
+                            250-500 Employees
+                        </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+                            San Francisco / Remote
+                        </span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-label-md text-label-md active:scale-95 transition-all">Follow</button>
+<button class="border border-outline-variant text-on-surface p-3 rounded-lg hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</header>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Left Content Column -->
+<div class="flex-grow space-y-stack-md lg:w-2/3">
+<!-- About Us Section -->
+<section class="level-1-card p-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">About Us</h2>
+<div class="space-y-4 text-on-surface-variant font-body-md text-body-md leading-relaxed">
+<p>Founded with the mission to accelerate global enterprise productivity, VelocityTech provides cutting-edge software solutions that eliminate operational friction. We believe that technology should empower, not hinder, the human potential within organizations.</p>
+<p>Our vision is to become the backbone of the modern digital enterprise, enabling real-time decision-making and seamless cross-functional collaboration. We are a team of dreamers, builders, and problem-solvers dedicated to making work feel effortless.</p>
+</div>
+</section>
+<!-- Culture & Values Bento -->
+<section>
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Culture &amp; Values</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="level-1-card p-6 flex flex-col items-center text-center">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="lightbulb">lightbulb</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2">Innovation First</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">We foster a "fail fast, learn faster" environment where new ideas are given the space to thrive.</p>
+</div>
+<div class="level-1-card p-6 flex flex-col items-center text-center">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="balance">balance</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2">Work-Life Harmony</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Sustainable productivity means respecting personal time and promoting holistic well-being.</p>
+</div>
+<div class="level-1-card p-6 flex flex-col items-center text-center">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2">Continuous Growth</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Every employee is given a generous learning budget and path for professional advancement.</p>
+</div>
+</div>
+</section>
+<!-- Life at VelocityTech Gallery -->
+<section class="level-1-card p-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-sm">Life at VelocityTech</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[400px]">
+<div class="col-span-2 row-span-2 rounded-xl overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A wide-angle, cinematic shot of a modern, high-tech corporate office in San Francisco. The space features large windows overlooking the city skyline, minimalist white furniture, and lush green plants. Professional individuals are seen collaborating in small groups in a bright, airy environment with soft natural lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPpHrExYqc1uGqzOA7RP66z-cIzvG8kmiWY9BAZ3SGvEDW-SobDa0rsMTekvYdH7cpwrk0N7HyZwUtrkpHL5NT80XmuOrZ0PG0tpRUrOSRW-WpjWHUbwMFzQBwfgdBaNcGd1ND59Bz37LtEHJ5LWn4EnqAlCEUYTUdd6kvuy2MlLrOZnkaU4WeG6SfgGJfT8DGgG3Ln8V_VvqWNIZTSy0Fk2VX6cm0hlWjFsi5VahikGxwbtbnuoPYYmkRDhQRrX8nTCW2D3Neld8')"></div>
+</div>
+<div class="rounded-xl overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A group of diverse software engineers and designers having an informal meeting in a glass-walled conference room. They are smiling and interacting with a digital whiteboard. The lighting is warm and inviting, emphasizing a collaborative and friendly company culture." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwz53bAsfJQOz6XeCL_xYcp0vxVdX_FcFdva0pbtFlEnao74tP0uBxZHZhsOtCBf49T7tcYE1bjiC1_9doRes3Xmc7ubDV2HI39nk73MHdnW9wd1yAOUlzEO5H7-_8M0eJocPgi3zuM09Ln3VCvnaI0S_Nzc5BpbJa2IB-a5VoVdHkaDdmYLFF4w1As4Bws2dHxfwnYT77aAPDKq3ZFYSVx5OtD-PUGsy_Hn1JLiYwvaDknB7FwD7mowrAZQDJcF-Ovox2jCMTY1c')"></div>
+</div>
+<div class="rounded-xl overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A close-up of a high-end designer workstation at a tech company. There is a sleek laptop, a large curved monitor displaying complex code and design software, a ergonomic keyboard, and a cup of specialty coffee. The aesthetic is extremely clean, minimalist, and modern." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6f0-QCeg73fqh6uTh8dsIqC6dX0a1Dcp2dLMjMW0zlU72P0YtxS1sEe1F_Vtr-iEfHgf7fhFX2-rE1CbUaOVrozrbWoEvrKkCuPZTV1FO_R8FRkFn6g4nevyfsaONb2qivYG4bdBgqIGFaaTz_nGJAJYJD7HwNUMtqSb2185BsTRMx9T-qRBsqVpn2D33c8LhFHiN48-SwhNhokUJuo-xpK4UFSq6fgEokfMu8V-ksRsl6YLq5Hu_5cpTLunQmJtb-tFgHBv3eNs')"></div>
+</div>
+<div class="col-span-2 rounded-xl overflow-hidden group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Employees enjoying a team-building social event on a rooftop terrace during sunset. The sky is a beautiful orange and pink. People are engaged in conversation, holding drinks, and looking over the San Francisco Bay Bridge. The atmosphere is celebratory and relaxed." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDM1BVzUHPWoT16HiAAlekylclX-HLISgQV2grzLZ39_hUUTbmfGp2GTlx3F1DVSnL7emuxwGe9KxLTF6DnOmMiWjvMRT90Kp34wHjwLOBnw2UDuw8PQzHNfEsYjUn-fGoWH0jb7kjG6Wt9JFbjb7NJml-JjTOBtBEI_Ca7eWxGqrvYmfNWPx6nVduph-jJlzu9Au02rWf7a_7wyp7_gRTiiaBiY1Knn5d2lLQV7j8SLG-UgTd9jsn71GcHe5Qe1ok1_5nojg_EvIc')"></div>
+</div>
+</div>
+</section>
+<!-- Open Positions -->
+<section>
+<div class="flex justify-between items-center mb-stack-sm">
+<h2 class="font-headline-md text-headline-md text-primary">Open Positions</h2>
+<a class="text-secondary font-label-md text-label-md hover:underline" href="#">View all 12 roles</a>
+</div>
+<div class="space-y-4">
+<!-- Job Item 1 -->
+<div class="level-1-card p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Senior Product Designer</h3>
+<div class="flex flex-wrap gap-3 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> Full-time</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="payments">payments</span> $160k - $210k</span>
+<span class="bg-secondary-container/10 text-secondary px-2 py-0.5 rounded font-label-sm text-[10px] uppercase tracking-wider">Remote Friendly</span>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md text-label-md active:scale-95 transition-all">Apply</button>
+</div>
+<!-- Job Item 2 -->
+<div class="level-1-card p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Lead Backend Engineer</h3>
+<div class="flex flex-wrap gap-3 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> Full-time</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="payments">payments</span> $180k - $240k</span>
+<span class="bg-secondary-container/10 text-secondary px-2 py-0.5 rounded font-label-sm text-[10px] uppercase tracking-wider">San Francisco</span>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md text-label-md active:scale-95 transition-all">Apply</button>
+</div>
+<!-- Job Item 3 -->
+<div class="level-1-card p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Marketing Operations Manager</h3>
+<div class="flex flex-wrap gap-3 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> Full-time</spa
